@@ -1,0 +1,6 @@
+Navigate to https://www.hyrtutorials.com/p/css-selectors-practice.html and write xpath and cssselector for textfield and buttons.
+XPath - //input[@type='text']
+CSS Selector - input[type='text']
+Buttons
+XPath - //button[normalize-space(text())='Button1'] , //button[normalize-space(text())='Button2'], //button[normalize-space(text())='Button3']
+CSS Selector - button#button1, button#button2, button#button3
